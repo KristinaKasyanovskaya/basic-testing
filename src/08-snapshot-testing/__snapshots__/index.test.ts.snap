@@ -1,0 +1,126 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`generateLinkedList should generate empty linked list from empty array using snapshot 1`] = `
+{
+  "next": null,
+  "value": null,
+}
+`;
+
+exports[`generateLinkedList should generate linked list from values 2 1`] = `
+{
+  "next": {
+    "next": {
+      "next": {
+        "next": null,
+        "value": null,
+      },
+      "value": 3,
+    },
+    "value": 2,
+  },
+  "value": 1,
+}
+`;
+
+exports[`generateLinkedList should generate linked list with longer array using snapshot 1`] = `
+{
+  "next": {
+    "next": {
+      "next": {
+        "next": {
+          "next": {
+            "next": {
+              "next": {
+                "next": {
+                  "next": {
+                    "next": {
+                      "next": null,
+                      "value": null,
+                    },
+                    "value": 10,
+                  },
+                  "value": 9,
+                },
+                "value": 8,
+              },
+              "value": 7,
+            },
+            "value": 6,
+          },
+          "value": 5,
+        },
+        "value": 4,
+      },
+      "value": 3,
+    },
+    "value": 2,
+  },
+  "value": 1,
+}
+`;
+
+exports[`generateLinkedList should generate linked list with mixed types using snapshot 1`] = `
+{
+  "next": {
+    "next": {
+      "next": {
+        "next": {
+          "next": {
+            "next": null,
+            "value": null,
+          },
+          "value": 5,
+        },
+        "value": "four",
+      },
+      "value": 3,
+    },
+    "value": "two",
+  },
+  "value": 1,
+}
+`;
+
+exports[`generateLinkedList should generate linked list with objects using snapshot 1`] = `
+{
+  "next": {
+    "next": {
+      "next": null,
+      "value": null,
+    },
+    "value": {
+      "id": 2,
+    },
+  },
+  "value": {
+    "id": 1,
+  },
+}
+`;
+
+exports[`generateLinkedList should generate linked list with single element using snapshot 1`] = `
+{
+  "next": {
+    "next": null,
+    "value": null,
+  },
+  "value": "single",
+}
+`;
+
+exports[`generateLinkedList should generate linked list with strings using snapshot 1`] = `
+{
+  "next": {
+    "next": {
+      "next": {
+        "next": null,
+        "value": null,
+      },
+      "value": "c",
+    },
+    "value": "b",
+  },
+  "value": "a",
+}
+`;
